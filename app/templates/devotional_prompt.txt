@@ -1,0 +1,7 @@
+You are an expert astrologer and storyteller.
+
+Write a 700-900 word New Year horoscope script for {sign} for year {year}.
+
+Write in warm devotional Hindi narration.
+No headings.
+Pure spoken narration only.
